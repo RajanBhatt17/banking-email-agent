@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environment
+venv/
+.venv/
+
+# Environment Variables
+.env
+
+# Logs
+logs/
+*.log
+
+# Runtime Data
+data/*.csv
+
+# IDE
+.vscode/
+.idea/
+
+# Model Files
+*.gguf
+*.bin
