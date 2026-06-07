@@ -1,0 +1,77 @@
+"id	emai_content	summary	sentiment	intents	entities	validation_results	api_results	finak_response	created_at",,,,,,,,,
+1,"
+Hello Team,
+
+Please provide my account balance
+for account 1234567890.
+
+Also send my April 2026 statement.
+
+Thank you.
+",Customer requests account balance and statement,NEUTRAL,"[""BALANCE_ENQUIRY"", ""STATEMENT_REQUEST""]","{""summary"": ""Customer requests account balance and statement"", ""sentiment"": ""NEUTRAL"", ""intents"": [""BALANCE_ENQUIRY"", ""STATEMENT_REQUEST""], ""account_number"": ""1234567890"", ""card_number"": null, ""statement_period"": ""April-2026"", ""transaction_count"": null}","{""account"": {""status"": ""ERROR"", ""message"": ""HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /validate-account/1234567890 (Caused by NewConnectionError(\""HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\""))""}, ""card"": {""status"": ""MISSING""}}","{""statement"": {""status"": ""ERROR"", ""message"": ""HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /statement/April-2026 (Caused by NewConnectionError(\""HTTPConnection(host='localhost', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\""))""}}","
+Dear Customer,
+
+Your account balance is INR 125000.
+
+Your statement for April 2026 has been generated.
+
+Thank you,
+Bank Support Team
+",15:37.9
+2,"
+Hello Team,
+
+Please provide my account balance
+for account 1234567890.
+
+Also send my April 2026 statement.
+
+Thank you.
+",Customer requests account balance and statement,NEUTRAL,"[""BALANCE_ENQUIRY"", ""STATEMENT_REQUEST""]","{""summary"": ""Customer requests account balance and statement"", ""sentiment"": ""NEUTRAL"", ""intents"": [""BALANCE_ENQUIRY"", ""STATEMENT_REQUEST""], ""account_number"": ""1234567890"", ""card_number"": null, ""statement_period"": ""April-2026"", ""transaction_count"": null}","{""account"": {""status"": ""VALID""}, ""card"": {""status"": ""MISSING""}}","{""balance"": {""account_number"": ""1234567890"", ""balance"": 125000}, ""statement"": {""period"": ""April-2026"", ""statement_file"": ""April-2026.pdf""}}","
+Dear Customer,
+
+Your account balance is INR 125000.
+
+Your statement for April 2026 has been generated.
+
+Thank you,
+Bank Support Team
+",18:13.0
+3,"
+Hello Team,
+
+Please provide my account balance
+for account 1234567890.
+
+Also send my April 2026 statement.
+
+Thank you.
+",Customer requests account balance and statement,NEUTRAL,"[""BALANCE_ENQUIRY"", ""STATEMENT_REQUEST""]","{""summary"": ""Customer requests account balance and statement"", ""sentiment"": ""NEUTRAL"", ""intents"": [""BALANCE_ENQUIRY"", ""STATEMENT_REQUEST""], ""account_number"": ""1234567890"", ""card_number"": null, ""statement_period"": ""April-2026"", ""transaction_count"": null}","{""account"": {""status"": ""VALID""}, ""card"": {""status"": ""MISSING""}}","{""balance"": {""account_number"": ""1234567890"", ""balance"": 125000}, ""statement"": {""period"": ""April-2026"", ""statement_file"": ""April-2026.pdf""}}","
+Dear Customer,
+
+Your account balance is INR 125000.
+
+Your statement for April 2026 has been generated.
+
+Thank you,
+Bank Support Team
+",20:27.6
+4,"
+Hello Team,
+
+Please provide my account balance
+for account 1234567890.
+
+Also send my April 2026 statement.
+
+Thank you.
+",Customer requests account balance and statement,NEUTRAL,"[""BALANCE_ENQUIRY"", ""STATEMENT_REQUEST""]","{""summary"": ""Customer requests account balance and statement"", ""sentiment"": ""NEUTRAL"", ""intents"": [""BALANCE_ENQUIRY"", ""STATEMENT_REQUEST""], ""account_number"": ""1234567890"", ""card_number"": null, ""statement_period"": ""April-2026"", ""transaction_count"": null}","{""account"": {""status"": ""VALID""}, ""card"": {""status"": ""MISSING""}}","{""balance"": {""account_number"": ""1234567890"", ""balance"": 125000}, ""statement"": {""period"": ""April-2026"", ""statement_file"": ""April-2026.pdf""}}","
+Dear Customer,
+
+Your account balance is INR 125000.
+
+Your statement for April 2026 has been generated.
+
+Thank you,
+Bank Support Team
+",2026-06-07 18:15:33.882283

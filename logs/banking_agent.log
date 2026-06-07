@@ -1,0 +1,25 @@
+2026-06-07 17:13:30.634 | INFO     | __main__:<module>:77 - Loading Llama model...
+2026-06-07 17:15:29.568 | INFO     | __main__:<module>:77 - Loading Llama model...
+2026-06-07 17:15:29.568 | INFO     | __main__:<module>:97 - Model loaded successfully
+2026-06-07 17:15:29.579 | INFO     | __main__:<module>:110 - Workflow initialized
+2026-06-07 17:15:29.580 | INFO     | __main__:<module>:156 - Starting workflow execution
+2026-06-07 17:15:37.839 | INFO     | __main__:<module>:164 - Workflow completed
+2026-06-07 17:15:37.885 | INFO     | __main__:<module>:177 - Email saved with ID: 1
+2026-06-07 17:15:37.926 | INFO     | __main__:<module>:236 - Audit logs saved
+2026-06-07 17:18:08.838 | INFO     | __main__:<module>:77 - Loading Llama model...
+2026-06-07 17:18:08.839 | INFO     | __main__:<module>:97 - Model loaded successfully
+2026-06-07 17:18:08.866 | INFO     | __main__:<module>:110 - Workflow initialized
+2026-06-07 17:18:08.867 | INFO     | __main__:<module>:156 - Starting workflow execution
+2026-06-07 17:18:13.017 | INFO     | __main__:<module>:164 - Workflow completed
+2026-06-07 17:18:13.039 | INFO     | __main__:<module>:177 - Email saved with ID: 2
+2026-06-07 17:18:13.155 | INFO     | __main__:<module>:236 - Audit logs saved
+2026-06-07 17:20:23.468 | INFO     | __main__:<module>:110 - Workflow initialized
+2026-06-07 17:20:23.469 | INFO     | __main__:<module>:156 - Starting workflow execution
+2026-06-07 17:20:27.569 | INFO     | __main__:<module>:164 - Workflow completed
+2026-06-07 17:20:27.588 | INFO     | __main__:<module>:177 - Email saved with ID: 3
+2026-06-07 17:20:27.646 | INFO     | __main__:<module>:236 - Audit logs saved
+2026-06-07 18:15:29.726 | INFO     | __main__:<module>:110 - Workflow initialized
+2026-06-07 18:15:29.727 | INFO     | __main__:<module>:156 - Starting workflow execution
+2026-06-07 18:15:33.881 | INFO     | __main__:<module>:164 - Workflow completed
+2026-06-07 18:15:33.882 | INFO     | __main__:<module>:177 - Email saved with ID: 4
+2026-06-07 18:15:33.968 | INFO     | __main__:<module>:236 - Audit logs saved
